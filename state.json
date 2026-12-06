@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T05:51:33.298Z",
+  "updatedAt": "2026-12-06T05:52:33.337Z",
   "sources": {
     "verdy": {
       "items": {
@@ -10,7 +10,7 @@
           "price": "JPY 1,980(USD 12.32)",
           "soldOut": false,
           "firstSeen": "2026-08-15T01:04:23.455Z",
-          "lastSeen": "2026-12-06T05:51:33.972Z"
+          "lastSeen": "2026-12-06T05:52:33.988Z"
         },
         "166878570": {
           "id": "166878570",
@@ -19,7 +19,7 @@
           "price": "JPY 5,500(USD 34.22)",
           "soldOut": true,
           "firstSeen": "2026-11-24T11:01:50.870Z",
-          "lastSeen": "2026-12-06T05:51:33.972Z"
+          "lastSeen": "2026-12-06T05:52:33.988Z"
         },
         "166893546": {
           "id": "166893546",
@@ -28,7 +28,7 @@
           "price": "JPY 13,200(USD 82.13)",
           "soldOut": true,
           "firstSeen": "2026-11-24T11:01:50.870Z",
-          "lastSeen": "2026-12-06T05:51:33.972Z"
+          "lastSeen": "2026-12-06T05:52:33.988Z"
         }
       },
       "notified": {}
@@ -42,7 +42,7 @@
           "price": "¥3,300",
           "soldOut": false,
           "firstSeen": "2026-12-04T22:50:02.627Z",
-          "lastSeen": "2026-12-06T05:51:36.233Z"
+          "lastSeen": "2026-12-06T05:52:36.387Z"
         },
         "99321916": {
           "id": "99321916",
@@ -51,7 +51,7 @@
           "price": "¥3,850",
           "soldOut": false,
           "firstSeen": "2026-12-01T03:46:55.225Z",
-          "lastSeen": "2026-12-06T05:51:36.233Z"
+          "lastSeen": "2026-12-06T05:52:36.387Z"
         },
         "147291831": {
           "id": "147291831",
@@ -60,7 +60,7 @@
           "price": "¥2,200",
           "soldOut": false,
           "firstSeen": "2026-11-20T05:24:45.889Z",
-          "lastSeen": "2026-12-06T05:51:36.233Z"
+          "lastSeen": "2026-12-06T05:52:36.387Z"
         },
         "149795652": {
           "id": "149795652",
@@ -69,7 +69,7 @@
           "price": "¥3,300",
           "soldOut": false,
           "firstSeen": "2026-11-28T11:00:58.916Z",
-          "lastSeen": "2026-12-06T05:51:36.233Z"
+          "lastSeen": "2026-12-06T05:52:36.387Z"
         },
         "149810248": {
           "id": "149810248",
@@ -78,7 +78,7 @@
           "price": "¥3,850",
           "soldOut": false,
           "firstSeen": "2026-12-01T03:47:56.241Z",
-          "lastSeen": "2026-12-06T05:51:36.233Z"
+          "lastSeen": "2026-12-06T05:52:36.387Z"
         },
         "157053389": {
           "id": "157053389",
@@ -87,7 +87,7 @@
           "price": "¥16,500",
           "soldOut": false,
           "firstSeen": "2026-12-04T22:36:02.385Z",
-          "lastSeen": "2026-12-06T05:51:36.233Z"
+          "lastSeen": "2026-12-06T05:52:36.387Z"
         },
         "157053450": {
           "id": "157053450",
@@ -96,7 +96,7 @@
           "price": "¥16,500",
           "soldOut": false,
           "firstSeen": "2026-12-04T22:36:02.385Z",
-          "lastSeen": "2026-12-06T05:51:36.233Z"
+          "lastSeen": "2026-12-06T05:52:36.387Z"
         },
         "159865879": {
           "id": "159865879",
@@ -105,7 +105,7 @@
           "price": "¥69,300",
           "soldOut": false,
           "firstSeen": "2026-11-26T13:17:24.379Z",
-          "lastSeen": "2026-12-06T05:51:36.233Z"
+          "lastSeen": "2026-12-06T05:52:36.387Z"
         },
         "160617153": {
           "id": "160617153",
@@ -114,7 +114,7 @@
           "price": "¥14,300",
           "soldOut": false,
           "firstSeen": "2026-12-03T08:39:33.400Z",
-          "lastSeen": "2026-12-06T05:51:36.233Z"
+          "lastSeen": "2026-12-06T05:52:36.387Z"
         },
         "161478331": {
           "id": "161478331",
@@ -123,7 +123,7 @@
           "price": "¥35,200",
           "soldOut": true,
           "firstSeen": "2026-12-03T08:40:33.945Z",
-          "lastSeen": "2026-12-06T05:51:36.233Z"
+          "lastSeen": "2026-12-06T05:52:36.387Z"
         },
         "161478343": {
           "id": "161478343",
@@ -132,7 +132,7 @@
           "price": "¥35,200",
           "soldOut": false,
           "firstSeen": "2026-12-03T08:40:33.945Z",
-          "lastSeen": "2026-12-06T05:51:36.233Z"
+          "lastSeen": "2026-12-06T05:52:36.387Z"
         },
         "161478487": {
           "id": "161478487",
@@ -141,7 +141,7 @@
           "price": "¥33,000",
           "soldOut": false,
           "firstSeen": "2026-11-26T13:17:24.379Z",
-          "lastSeen": "2026-12-06T05:51:36.233Z"
+          "lastSeen": "2026-12-06T05:52:36.387Z"
         },
         "161478561": {
           "id": "161478561",
@@ -150,7 +150,7 @@
           "price": "¥33,000",
           "soldOut": false,
           "firstSeen": "2026-11-26T13:17:24.379Z",
-          "lastSeen": "2026-12-06T05:51:36.233Z"
+          "lastSeen": "2026-12-06T05:52:36.387Z"
         },
         "161479359": {
           "id": "161479359",
@@ -159,7 +159,7 @@
           "price": "¥29,700",
           "soldOut": false,
           "firstSeen": "2026-12-04T22:47:02.555Z",
-          "lastSeen": "2026-12-06T05:51:36.233Z"
+          "lastSeen": "2026-12-06T05:52:36.387Z"
         },
         "161479408": {
           "id": "161479408",
@@ -168,7 +168,7 @@
           "price": "¥29,700",
           "soldOut": true,
           "firstSeen": "2026-12-04T22:47:02.555Z",
-          "lastSeen": "2026-12-06T05:51:36.233Z"
+          "lastSeen": "2026-12-06T05:52:36.387Z"
         },
         "161479859": {
           "id": "161479859",
@@ -177,7 +177,7 @@
           "price": "¥33,000",
           "soldOut": false,
           "firstSeen": "2026-11-28T14:47:48.921Z",
-          "lastSeen": "2026-12-06T05:51:36.233Z"
+          "lastSeen": "2026-12-06T05:52:36.387Z"
         },
         "161481557": {
           "id": "161481557",
@@ -186,7 +186,7 @@
           "price": "¥33,000",
           "soldOut": true,
           "firstSeen": "2026-11-26T13:17:24.379Z",
-          "lastSeen": "2026-12-06T05:51:36.233Z"
+          "lastSeen": "2026-12-06T05:52:36.387Z"
         },
         "163847352": {
           "id": "163847352",
@@ -195,7 +195,7 @@
           "price": "¥4,510",
           "soldOut": false,
           "firstSeen": "2026-11-20T05:24:45.889Z",
-          "lastSeen": "2026-12-06T05:51:36.233Z"
+          "lastSeen": "2026-12-06T05:52:36.387Z"
         },
         "163847386": {
           "id": "163847386",
@@ -204,7 +204,7 @@
           "price": "¥3,850",
           "soldOut": false,
           "firstSeen": "2026-11-20T05:24:45.889Z",
-          "lastSeen": "2026-12-06T05:51:36.233Z"
+          "lastSeen": "2026-12-06T05:52:36.387Z"
         },
         "164416491": {
           "id": "164416491",
@@ -213,7 +213,7 @@
           "price": "¥16,500",
           "soldOut": false,
           "firstSeen": "2026-12-04T22:48:02.297Z",
-          "lastSeen": "2026-12-06T05:51:36.233Z"
+          "lastSeen": "2026-12-06T05:52:36.387Z"
         },
         "164416626": {
           "id": "164416626",
@@ -222,7 +222,7 @@
           "price": "¥16,500",
           "soldOut": false,
           "firstSeen": "2026-12-04T22:48:02.297Z",
-          "lastSeen": "2026-12-06T05:51:36.233Z"
+          "lastSeen": "2026-12-06T05:52:36.387Z"
         },
         "164416657": {
           "id": "164416657",
@@ -231,7 +231,7 @@
           "price": "¥16,500",
           "soldOut": false,
           "firstSeen": "2026-12-04T22:48:02.297Z",
-          "lastSeen": "2026-12-06T05:51:36.233Z"
+          "lastSeen": "2026-12-06T05:52:36.387Z"
         },
         "165518925": {
           "id": "165518925",
@@ -240,7 +240,7 @@
           "price": "¥99,000",
           "soldOut": false,
           "firstSeen": "2026-11-26T13:17:24.379Z",
-          "lastSeen": "2026-12-06T05:51:36.233Z"
+          "lastSeen": "2026-12-06T05:52:36.387Z"
         },
         "165531645": {
           "id": "165531645",
@@ -249,13 +249,31 @@
           "price": "¥74,800",
           "soldOut": true,
           "firstSeen": "2026-12-03T11:00:38.463Z",
-          "lastSeen": "2026-12-06T05:51:36.233Z"
+          "lastSeen": "2026-12-06T05:52:36.387Z"
         }
       },
       "notified": {}
     },
     "cottonpan": {
       "items": {
+        "37989392": {
+          "id": "37989392",
+          "name": "キューティパイ/スウェット JPY 11,000(USD 68.44) made in japan 薄手の柔らかい生地を使用したポッケ付きのスウェット。 肌触りがすごく良いです！！ cottonpanのプリントは宅刷り！！！！ SIZE:1 着丈:66cm 身幅:65cm SIZE:3 着丈:74cm 身幅:72cm",
+          "url": "https://cottonpan.thebase.in/items/37989392",
+          "price": "JPY 11,000(USD 68.44)",
+          "soldOut": false,
+          "firstSeen": "2026-12-06T05:52:38.774Z",
+          "lastSeen": "2026-12-06T05:52:38.774Z"
+        },
+        "37989407": {
+          "id": "37989407",
+          "name": "ロマンチック JPY 22,000(USD 136.88) made in Japan 薄手の柔らかい生地を使用したポッケ付きのスウェット。 cottonpanのプリントは宅刷りです！！ SIZE:0 着丈:65cm 身幅:62cm SIZE:1 着丈:66cm 身幅:65cm",
+          "url": "https://cottonpan.thebase.in/items/37989407",
+          "price": "JPY 22,000(USD 136.88)",
+          "soldOut": false,
+          "firstSeen": "2026-12-06T05:52:38.774Z",
+          "lastSeen": "2026-12-06T05:52:38.774Z"
+        },
         "56385855": {
           "id": "56385855",
           "name": "Marvin/タートルネックスウェット JPY 11,000(USD 68.44) Marvin cotton100% made in japan タートルネックスウェットです、タートルネックも緩めで短めですので、畳んでも伸ばしても良い構造になってます。 形は樽型シルエットで 腕が長め設定になってますので、 タルマせても伸ばして手袋感覚での 着用のはばがあります。 カラー GRAY×BROWN×K",
@@ -263,7 +281,16 @@
           "price": "JPY 11,000(USD 68.44)",
           "soldOut": false,
           "firstSeen": "2026-12-06T05:14:37.540Z",
-          "lastSeen": "2026-12-06T05:51:38.563Z"
+          "lastSeen": "2026-12-06T05:52:38.774Z"
+        },
+        "57099304": {
+          "id": "57099304",
+          "name": "breaker parka/スウェットパーカー JPY 26,200(USD 163.01) SOLD OUT made in Japan バイカラーに裏地がサーマルを使用した肉厚のスウェットパーカーです。 カラー GREEN/BORDEAUX サイズ 1 サイズ詳細 Size1 着丈68cm 身幅65cm 肩幅60cm 袖丈61cm",
+          "url": "https://cottonpan.thebase.in/items/57099304",
+          "price": "JPY 26,200(USD 163.01)",
+          "soldOut": true,
+          "firstSeen": "2026-12-06T05:52:38.774Z",
+          "lastSeen": "2026-12-06T05:52:38.774Z"
         },
         "66079767": {
           "id": "66079767",
@@ -272,7 +299,16 @@
           "price": "JPY 15,400(USD 95.82)",
           "soldOut": false,
           "firstSeen": "2026-12-06T05:14:37.540Z",
-          "lastSeen": "2026-12-06T05:51:38.563Z"
+          "lastSeen": "2026-12-06T05:52:38.774Z"
+        },
+        "79136299": {
+          "id": "79136299",
+          "name": "AKOM /後付けパーカー JPY 22,000(USD 136.88) Akom made in japan Size 1 着丈63cm 身幅58cm 肩幅54cm 袖丈64cm Size 2 着丈67cm 身幅66cm 肩幅60cm 袖丈70cm Size 3 着丈 76cm 身幅 74cm 肩幅 68cm 袖丈 70cm ストレートなVintageディテールな 仕上がりになってます。 サイズ",
+          "url": "https://cottonpan.thebase.in/items/79136299",
+          "price": "JPY 22,000(USD 136.88)",
+          "soldOut": false,
+          "firstSeen": "2026-12-06T05:52:38.774Z",
+          "lastSeen": "2026-12-06T05:52:38.774Z"
         },
         "93569351": {
           "id": "93569351",
@@ -281,43 +317,7 @@
           "price": "JPY 16,500(USD 102.66)",
           "soldOut": false,
           "firstSeen": "2026-12-06T05:14:37.540Z",
-          "lastSeen": "2026-12-06T05:51:38.563Z"
-        },
-        "158645686": {
-          "id": "158645686",
-          "name": "PETER ネルシャツL/S JPY 33,000(USD 205.32) PETER made in japan cotton100% size 1 着丈 70cm 身幅 57cm 肩幅 45cm 袖丈 57cm size 2 着丈 75cm 身幅 65cm 肩幅 50cm 袖丈 62cm size 3 着丈 80cm 身幅 73cm 肩幅 55cm 袖丈 67cm スパイダーマンをテーマに今回",
-          "url": "https://cottonpan.thebase.in/items/158645686",
-          "price": "JPY 33,000(USD 205.32)",
-          "soldOut": false,
-          "firstSeen": "2026-09-21T02:22:24.145Z",
-          "lastSeen": "2026-12-06T05:51:38.563Z"
-        },
-        "158645780": {
-          "id": "158645780",
-          "name": "PETER ネルシャツL/S JPY 33,000(USD 205.32) PETER made in japan cotton100% size 1 着丈 70cm 身幅 57cm 肩幅 45cm 袖丈 57cm size 2 着丈 75cm 身幅 65cm 肩幅 50cm 袖丈 62cm size 3 着丈 80cm 身幅 73cm 肩幅 55cm 袖丈 67cm スパイダーマンをテーマに今回",
-          "url": "https://cottonpan.thebase.in/items/158645780",
-          "price": "JPY 33,000(USD 205.32)",
-          "soldOut": false,
-          "firstSeen": "2026-09-21T02:22:24.145Z",
-          "lastSeen": "2026-12-06T05:51:38.563Z"
-        },
-        "159014585": {
-          "id": "159014585",
-          "name": "Stole/Heat With Color (グレー) JPY 16,500(USD 102.66) SOLD OUT Stole/H.W.C Print made in japan body Rothco size 107cmX107cm インクは 温度の変化によって色が消色／発色を繰り返す可逆性のサーモクロミック色素です。マイクロカプセル化された成分が温度により反応し可逆的に消色↔発色を繰り返",
-          "url": "https://cottonpan.thebase.in/items/159014585",
-          "price": "JPY 16,500(USD 102.66)",
-          "soldOut": true,
-          "firstSeen": "2026-09-23T03:47:40.539Z",
-          "lastSeen": "2026-12-06T05:51:38.563Z"
-        },
-        "159014606": {
-          "id": "159014606",
-          "name": "Stole/Heat With Color (カーキ) JPY 16,500(USD 102.66) Stole/H.W.C Print made in japan body Rothco size 107cmX107cm インクは 温度の変化によって色が消色／発色を繰り返す可逆性のサーモクロミック色素です。マイクロカプセル化された成分が温度により反応し可逆的に消色↔発色を繰り返します。 プリント",
-          "url": "https://cottonpan.thebase.in/items/159014606",
-          "price": "JPY 16,500(USD 102.66)",
-          "soldOut": false,
-          "firstSeen": "2026-09-23T03:48:40.409Z",
-          "lastSeen": "2026-12-06T05:51:38.563Z"
+          "lastSeen": "2026-12-06T05:52:38.774Z"
         },
         "159014623": {
           "id": "159014623",
@@ -326,7 +326,7 @@
           "price": "JPY 16,500(USD 102.66)",
           "soldOut": false,
           "firstSeen": "2026-09-23T03:48:40.409Z",
-          "lastSeen": "2026-12-06T05:51:38.563Z"
+          "lastSeen": "2026-12-06T05:52:38.774Z"
         },
         "159014677": {
           "id": "159014677",
@@ -335,7 +335,7 @@
           "price": "JPY 16,500(USD 102.66)",
           "soldOut": false,
           "firstSeen": "2026-09-23T03:48:40.409Z",
-          "lastSeen": "2026-12-06T05:51:38.563Z"
+          "lastSeen": "2026-12-06T05:52:38.774Z"
         },
         "159218415": {
           "id": "159218415",
@@ -344,7 +344,7 @@
           "price": "JPY 12,100(USD 75.28)",
           "soldOut": false,
           "firstSeen": "2026-09-24T09:30:18.727Z",
-          "lastSeen": "2026-12-06T05:51:38.563Z"
+          "lastSeen": "2026-12-06T05:52:38.774Z"
         },
         "159218458": {
           "id": "159218458",
@@ -353,7 +353,7 @@
           "price": "JPY 12,100(USD 75.28)",
           "soldOut": false,
           "firstSeen": "2026-09-24T09:31:19.145Z",
-          "lastSeen": "2026-12-06T05:51:38.563Z"
+          "lastSeen": "2026-12-06T05:52:38.774Z"
         },
         "159218481": {
           "id": "159218481",
@@ -362,7 +362,7 @@
           "price": "JPY 12,100(USD 75.28)",
           "soldOut": false,
           "firstSeen": "2026-09-24T09:32:19.373Z",
-          "lastSeen": "2026-12-06T05:51:38.563Z"
+          "lastSeen": "2026-12-06T05:52:38.774Z"
         },
         "159218520": {
           "id": "159218520",
@@ -371,7 +371,7 @@
           "price": "JPY 12,100(USD 75.28)",
           "soldOut": false,
           "firstSeen": "2026-09-24T09:32:19.373Z",
-          "lastSeen": "2026-12-06T05:51:38.563Z"
+          "lastSeen": "2026-12-06T05:52:38.774Z"
         },
         "164441452": {
           "id": "164441452",
@@ -380,7 +380,7 @@
           "price": "JPY 13,200(USD 82.13)",
           "soldOut": false,
           "firstSeen": "2026-10-31T08:47:27.797Z",
-          "lastSeen": "2026-12-06T05:51:38.563Z"
+          "lastSeen": "2026-12-06T05:52:38.774Z"
         },
         "164441782": {
           "id": "164441782",
@@ -389,7 +389,7 @@
           "price": "JPY 13,200(USD 82.13)",
           "soldOut": false,
           "firstSeen": "2026-10-31T08:47:27.797Z",
-          "lastSeen": "2026-12-06T05:51:38.563Z"
+          "lastSeen": "2026-12-06T05:52:38.774Z"
         },
         "164441962": {
           "id": "164441962",
@@ -398,7 +398,7 @@
           "price": "JPY 13,200(USD 82.13)",
           "soldOut": false,
           "firstSeen": "2026-10-31T08:47:27.797Z",
-          "lastSeen": "2026-12-06T05:51:38.563Z"
+          "lastSeen": "2026-12-06T05:52:38.774Z"
         },
         "164442000": {
           "id": "164442000",
@@ -407,7 +407,7 @@
           "price": "JPY 13,200(USD 82.13)",
           "soldOut": false,
           "firstSeen": "2026-10-31T08:47:27.797Z",
-          "lastSeen": "2026-12-06T05:51:38.563Z"
+          "lastSeen": "2026-12-06T05:52:38.774Z"
         },
         "164643220": {
           "id": "164643220",
@@ -416,7 +416,7 @@
           "price": "JPY 13,200(USD 82.13)",
           "soldOut": false,
           "firstSeen": "2026-10-31T08:47:27.797Z",
-          "lastSeen": "2026-12-06T05:51:38.563Z"
+          "lastSeen": "2026-12-06T05:52:38.774Z"
         },
         "164643369": {
           "id": "164643369",
@@ -425,7 +425,7 @@
           "price": "JPY 13,200(USD 82.13)",
           "soldOut": false,
           "firstSeen": "2026-10-31T08:47:27.797Z",
-          "lastSeen": "2026-12-06T05:51:38.563Z"
+          "lastSeen": "2026-12-06T05:52:38.774Z"
         },
         "167545569": {
           "id": "167545569",
@@ -434,7 +434,7 @@
           "price": "JPY 13,200(USD 82.13)",
           "soldOut": false,
           "firstSeen": "2026-12-01T06:29:04.202Z",
-          "lastSeen": "2026-12-06T05:51:38.563Z"
+          "lastSeen": "2026-12-06T05:52:38.774Z"
         },
         "167545706": {
           "id": "167545706",
@@ -443,7 +443,7 @@
           "price": "JPY 13,200(USD 82.13)",
           "soldOut": false,
           "firstSeen": "2026-12-01T06:29:04.202Z",
-          "lastSeen": "2026-12-06T05:51:38.563Z"
+          "lastSeen": "2026-12-06T05:52:38.774Z"
         },
         "167545783": {
           "id": "167545783",
@@ -452,7 +452,7 @@
           "price": "JPY 13,200(USD 82.13)",
           "soldOut": false,
           "firstSeen": "2026-12-01T06:29:04.202Z",
-          "lastSeen": "2026-12-06T05:51:38.563Z"
+          "lastSeen": "2026-12-06T05:52:38.774Z"
         },
         "167545939": {
           "id": "167545939",
@@ -461,7 +461,7 @@
           "price": "JPY 13,200(USD 82.13)",
           "soldOut": false,
           "firstSeen": "2026-12-01T06:29:04.202Z",
-          "lastSeen": "2026-12-06T05:51:38.563Z"
+          "lastSeen": "2026-12-06T05:52:38.774Z"
         },
         "167546034": {
           "id": "167546034",
@@ -470,13 +470,17 @@
           "price": "JPY 13,200(USD 82.13)",
           "soldOut": false,
           "firstSeen": "2026-12-01T06:29:04.202Z",
-          "lastSeen": "2026-12-06T05:51:38.563Z"
+          "lastSeen": "2026-12-06T05:52:38.774Z"
         }
       },
       "notified": {
         "93569351:new": "2026-12-06T05:14:37.540Z",
         "56385855:new": "2026-12-06T05:14:37.540Z",
-        "66079767:new": "2026-12-06T05:14:37.540Z"
+        "66079767:new": "2026-12-06T05:14:37.540Z",
+        "57099304:new": "2026-12-06T05:52:38.774Z",
+        "37989392:new": "2026-12-06T05:52:38.774Z",
+        "37989407:new": "2026-12-06T05:52:38.774Z",
+        "79136299:new": "2026-12-06T05:52:38.774Z"
       }
     },
     "niceness-ss26": {
@@ -487,7 +491,7 @@
           "url": "https://www.niceness.jp/en/products/kirkland-26ss",
           "soldOut": false,
           "firstSeen": "2026-07-06T15:25:42.348Z",
-          "lastSeen": "2026-12-06T05:51:40.279Z"
+          "lastSeen": "2026-12-06T05:52:40.501Z"
         },
         "jordan-26ss": {
           "id": "jordan-26ss",
@@ -495,7 +499,7 @@
           "url": "https://www.niceness.jp/en/products/jordan-26ss",
           "soldOut": false,
           "firstSeen": "2026-07-06T15:25:42.348Z",
-          "lastSeen": "2026-12-06T05:51:40.279Z"
+          "lastSeen": "2026-12-06T05:52:40.501Z"
         },
         "method-26ss": {
           "id": "method-26ss",
@@ -503,7 +507,7 @@
           "url": "https://www.niceness.jp/en/products/method-26ss",
           "soldOut": false,
           "firstSeen": "2026-07-06T15:25:42.348Z",
-          "lastSeen": "2026-12-06T05:51:40.279Z"
+          "lastSeen": "2026-12-06T05:52:40.501Z"
         },
         "loess-26ss": {
           "id": "loess-26ss",
@@ -511,7 +515,7 @@
           "url": "https://www.niceness.jp/en/products/loess-26ss",
           "soldOut": false,
           "firstSeen": "2026-07-06T15:25:42.348Z",
-          "lastSeen": "2026-12-06T05:51:40.279Z"
+          "lastSeen": "2026-12-06T05:52:40.501Z"
         },
         "molina-26ss": {
           "id": "molina-26ss",
@@ -519,7 +523,7 @@
           "url": "https://www.niceness.jp/en/products/molina-26ss",
           "soldOut": false,
           "firstSeen": "2026-07-06T15:25:42.348Z",
-          "lastSeen": "2026-12-06T05:51:40.279Z"
+          "lastSeen": "2026-12-06T05:52:40.501Z"
         },
         "coogan-26ss": {
           "id": "coogan-26ss",
@@ -527,7 +531,7 @@
           "url": "https://www.niceness.jp/en/products/coogan-26ss",
           "soldOut": false,
           "firstSeen": "2026-07-06T15:25:42.348Z",
-          "lastSeen": "2026-12-06T05:51:40.279Z"
+          "lastSeen": "2026-12-06T05:52:40.501Z"
         },
         "i-joshua-26ss": {
           "id": "i-joshua-26ss",
@@ -535,7 +539,7 @@
           "url": "https://www.niceness.jp/en/products/i-joshua-26ss",
           "soldOut": false,
           "firstSeen": "2026-07-06T15:25:42.348Z",
-          "lastSeen": "2026-12-06T05:51:40.279Z"
+          "lastSeen": "2026-12-06T05:52:40.501Z"
         },
         "c-joshua-26ss": {
           "id": "c-joshua-26ss",
@@ -543,7 +547,7 @@
           "url": "https://www.niceness.jp/en/products/c-joshua-26ss",
           "soldOut": false,
           "firstSeen": "2026-07-06T15:25:42.348Z",
-          "lastSeen": "2026-12-06T05:51:40.279Z"
+          "lastSeen": "2026-12-06T05:52:40.501Z"
         }
       },
       "notified": {}
